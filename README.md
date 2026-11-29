@@ -149,8 +149,8 @@ React·TypeScript로 웹 서비스를 만들어요. AI·뇌파·로봇과 웹을
 | 대상 | 구글 후원 AI커리어스쿨 LAUNCH 창업톤 | 잡어드림 |
 | 대상 | 경북 X AI 문제해결 해커톤 · 한동대 산학협력단 | 팜사인 |
 | 최우수상 | 2025 한동대 SW 페스티벌 · SW 전공부문 | 모보까 |
-| 우수상 | 2026 한동대 SW 페스티벌 | [여러시](https://github.com/Estherdami-cmd/Sharing) |
-| 장려상 | 2026 한동대 SW 페스티벌 | [물어볼래](https://github.com/LikeLionHGU/Aewonhaeseo-Front) · [Bisang](https://github.com/EEGMeditation-HCI02/Bisang) |
+| 우수상 | 2026 한동대 SW 페스티벌 · SW 융합부문 | [여러시](https://github.com/Estherdami-cmd/Sharing) |
+| 장려상 | 2026 한동대 SW 페스티벌 · SW 전공부문 | [물어볼래](https://github.com/LikeLionHGU/Aewonhaeseo-Front) · [Bisang](https://github.com/EEGMeditation-HCI02/Bisang) |
 | 장려상 | 2025 업스테이지 주관 AI Agent 해커톤 | — |
 | 장려상 | 2026 업스테이지 주관 AI Agent 해커톤 | — |
 | 장려상 | 2026 Campus AX-Ton 최종 해커톤 · 멋쟁이사자처럼 (고용노동부 미래내일일경험) | [여러시](https://github.com/Estherdami-cmd/Sharing) |
