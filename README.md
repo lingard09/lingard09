@@ -51,7 +51,7 @@ React·TypeScript로 웹 서비스를 만들어요. AI·뇌파·로봇과 웹을
 <a href="https://sharing-khaki.vercel.app"><img src="./assets/projects/sharing.png" width="100%" alt="여러시 서비스 대표 화면" /></a>
 <h3><a href="https://github.com/Estherdami-cmd/Sharing">🤝 여러시</a></h3>
 <p>사진으로 연결하는 나눔 매칭</p>
-<p><strong>🏅 Campus AX-Ton 최종 해커톤 장려상</strong></p>
+<p><strong>🥉 2026 SW 페스티벌 우수상 · 🏅 Campus AX-Ton 장려상</strong></p>
 <p><strong>🛠️ 제가 맡았어요</strong><br />개발 리드 · 사진 인식 API · 품목 매칭 · AI 문서 작성</p>
 <p>‘기한 없음’과 ‘판독 실패’를 분리해 추가 입력을 받고, AI 일반명과 문자열 규칙으로 품목을 매칭했습니다.</p>
 <p><code>Next.js · TypeScript · OpenAI</code></p>
@@ -81,7 +81,7 @@ React·TypeScript로 웹 서비스를 만들어요. AI·뇌파·로봇과 웹을
 <a href="https://bi-sang.pages.dev/"><img src="./assets/projects/bisang.png" width="100%" alt="Bisang 서비스 대표 화면" /></a>
 <h3><a href="https://github.com/EEGMeditation-HCI02/Bisang">🧘 Bisang</a></h3>
 <p>뇌파·자세 정보로 돌아보는 명상</p>
-
+<p><strong>🏅 2026 SW 페스티벌 장려상</strong></p>
 <p><strong>🛠️ 제가 맡았어요</strong><br />장비 연결 · 뇌파 파싱 · 자세 분석·리포트</p>
 <p>고빈도 원시 패킷 대신 필요한 지표 수신 시 차트를 갱신하도록 바꾸고, 세션 분석 결과를 리포트에 연결했습니다.</p>
 <p><code>React · TypeScript · Web Serial · MediaPipe</code></p>
@@ -97,7 +97,7 @@ React·TypeScript로 웹 서비스를 만들어요. AI·뇌파·로봇과 웹을
 <a href="https://aewonhaeseo-front.vercel.app"><img src="./assets/projects/mulleobollae.png" width="100%" alt="물어볼래 서비스 대표 화면" /></a>
 <h3><a href="https://github.com/LikeLionHGU/Aewonhaeseo-Front">💧 물어볼래</a></h3>
 <p>질문에서 원본 근거까지, 수질 데이터 분석</p>
-
+<p><strong>🏅 2026 SW 페스티벌 장려상</strong></p>
 <p><strong>🛠️ 제가 맡았어요</strong><br />API 클라이언트 · 질문 파서 · 인증·배포 연동</p>
 <p>질문을 분석 조건으로 변환하고, 배포 환경에서 API 대신 HTML이 반환되던 문제를 프록시와 응답 검증으로 처리했습니다.</p>
 <p><code>Vue 3 · TypeScript · Vercel · Cloudflare</code></p>
@@ -149,7 +149,10 @@ React·TypeScript로 웹 서비스를 만들어요. AI·뇌파·로봇과 웹을
 | 대상 | 구글 후원 AI커리어스쿨 LAUNCH 창업톤 | 잡어드림 |
 | 대상 | 경북 X AI 문제해결 해커톤 · 한동대 산학협력단 | 팜사인 |
 | 최우수상 | 2025 한동대 SW 페스티벌 · SW 전공부문 | 모보까 |
-| 장려상 | 업스테이지 주관 AI Agent 해커톤 | — |
+| 우수상 | 2026 한동대 SW 페스티벌 | [여러시](https://github.com/Estherdami-cmd/Sharing) |
+| 장려상 | 2026 한동대 SW 페스티벌 | [물어볼래](https://github.com/LikeLionHGU/Aewonhaeseo-Front) · [Bisang](https://github.com/EEGMeditation-HCI02/Bisang) |
+| 장려상 | 2025 업스테이지 주관 AI Agent 해커톤 | — |
+| 장려상 | 2026 업스테이지 주관 AI Agent 해커톤 | — |
 | 장려상 | 2026 Campus AX-Ton 최종 해커톤 · 멋쟁이사자처럼 (고용노동부 미래내일일경험) | [여러시](https://github.com/Estherdami-cmd/Sharing) |
 | 장려상 | 2026 지역 문제해결 아이디어톤 · 경북창조경제혁신센터 | [참다랑어 정치망 스마트 키트](https://github.com/SmartTunaNet/tuna-detection-model) |
 | 선정 | 2026 이노테크 지원사업 | 경제의 숲 |
